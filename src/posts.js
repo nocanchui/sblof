@@ -8,7 +8,7 @@ window.POSTS = [
     {
     title: "责任",
     date: "2026-12-03",
-    desc: "小短篇pwp",
+    desc: "pwp小短篇",
     slug: "zeren"
   },
   {
