@@ -32,7 +32,7 @@ window.POSTS = [
   {
     title: "有点不对劲的初夜（实战篇）",
     date: "2026-11-15",
-    desc: "搞笑R18番外",
+    desc: "有点不对劲系列R18番外",
     slug: "chuye"
   },
     {
