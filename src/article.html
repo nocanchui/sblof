@@ -145,10 +145,34 @@ fetch('posts/' + encodeURIComponent(slug) + '.md', {
       ? '<a class="pager-btn" href="#" data-page="' + (currentPage + 1) + '" rel="next">下一页</a>'
       : '<span class="pager-btn is-disabled">下一页</span>');
 
-    // 附一行「第 x / y 页」
-    parts.push('<span class="pager-info">第 ' + currentPage + ' / ' + total + ' 页</span>');
+       // 附一行「第 x / y 页」+ 跳转到指定页
+    parts.push(
+      '<span class="pager-info">' +
+        '<span class="pager-count">第 ' + currentPage + ' / ' + total + ' 页</span>' +
+        '<form class="pager-jump" action="#">' +
+          '<label>跳至 <input type="number" min="1" max="' + total + '" step="1" ' +
+            'value="' + currentPage + '" inputmode="numeric" aria-label="跳转到页码"> 页</label>' +
+          '<button type="submit">跳转</button>' +
+        '</form>' +
+      '</span>'
+    );
 
     pagerEl.innerHTML = parts.join('');
+  }
+
+  // 跳转到指定页（越界自动钳制到 1 ~ pages.length）
+  function jumpToPage(value) {
+    const n = parseInt(value, 10);
+    const target = Number.isFinite(n)
+      ? Math.min(Math.max(1, n), pages.length)
+      : currentPage;
+
+    if (target === currentPage) {
+      renderPager();   // 输入非法或就是当前页时，把输入框恢复成当前页码
+      return;
+    }
+    currentPage = target;
+    renderPage();
   }
 
   function pageNumbers(current, total) {
@@ -194,6 +218,13 @@ fetch('posts/' + encodeURIComponent(slug) + '.md', {
     e.preventDefault();
     currentPage = parseInt(link.dataset.page, 10);
     renderPage();
+  });
+    // 分页条里的「跳转」表单（用委托，因为 pagerEl 每次渲染都会重建）
+  pagerEl.addEventListener('submit', function (e) {
+    if (!e.target.matches('form.pager-jump')) return;
+    e.preventDefault();
+    const input = e.target.querySelector('input');
+    jumpToPage(input ? input.value : '');
   });
 
   // 支持浏览器前进/后退、手改 hash
