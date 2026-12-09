@@ -6,6 +6,12 @@
 
 window.POSTS = [
     {
+    title: "待春之人",
+    date: "2026-12-09",
+    desc: "",
+    slug: "spring"
+  },
+    {
     title: "责任",
     date: "2026-12-03",
     desc: "pwp小短篇",
