@@ -21,7 +21,7 @@
 ２本装！
 『有点不对劲的跟踪狂！』
 司君被跟踪狂骚扰，类被冤枉的故事。
-稍微有一点[【有点不对劲的18禁观剧】](https://dddei.lofter.com/post/1f33c83a_3f949b873)和[【不想要第二次被触碰】](https://dddei.lofter.com/post/1f33c83a_3f950edb5)的梗。
+稍微有一点[【有点不对劲的18禁观剧】](https://dddei.lofter.com/post/1f33c83a_3f949b873)和[【不想要第二次被触碰】](https://nocanchui.github.io/sblof/article.html?p=2ci#)的梗。
 
 *注意：该篇内含【不想要第二次被触碰】的完整剧透。建议想看的人看完再来。
 *除了剧透原因，个人也推荐看完【~~对劲的跟踪狂~~不想要第二次被触碰】再看该篇，笑果更佳。
@@ -38,7 +38,7 @@
 
 **『有点不对劲的跟踪狂！』**
 
-\*注意：本篇含有[【不想要第二次被接触】](https://dddei.lofter.com/post/1f33c83a_3f950edb5)的完整剧透。建议想看的人看完再来。
+\*注意：本篇含有[【不想要第二次被接触】](https://nocanchui.github.io/sblof/article.html?p=2ci#)的完整剧透。建议想看的人看完再来。
 
 「类，我有话跟你说。」
 
