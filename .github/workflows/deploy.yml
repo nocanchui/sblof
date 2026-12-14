@@ -38,7 +38,7 @@ jobs:
             --remember 168 \
             --share-remember \
             --template ./src/password_template.html \
-            --template-title "WS接下来要参加试镜的剧目是？" \
+            --template-title "WS接下来要参加试镜的剧目是？(标点符号是英文输入)" \
             --template-instructions "tips:不想反复输密码记得点Remember me" \
             --short \
             --directory ./dist
