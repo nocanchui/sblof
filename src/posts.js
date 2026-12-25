@@ -26,7 +26,7 @@ window.POSTS = [
     {
     title: "待春之人",
     date: "2026-12-09",
-    desc: "",
+    desc: "《等待春天的乌托邦》后日谈",
     slug: "spring"
   },
     {
