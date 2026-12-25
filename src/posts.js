@@ -6,6 +6,12 @@
 
 window.POSTS = [
     {
+    title: "《最终时刻》作者杂谈",
+    date: "2026-12-26",
+    desc: "原作者创作笔记",
+    slug: "note"
+  },
+    {
     title: "那样的生物",
     date: "2026-12-12",
     desc: "",
